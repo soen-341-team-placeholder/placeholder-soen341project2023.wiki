@@ -4,12 +4,16 @@
 
 ### **Details**
 > ##### Date: January 29, 2023
-> ##### Start Time: 11 am
+> ##### Start Time: 4:35 pm
 > ##### End Time: ---
 
 ### Attendees
 
 - *Walid Achlaf*
+- *Bryan Andrianantenaina*
+- *Youssef Alsheghri*
+- *Khalil Garaali*
+- *Minh Huynh*
 
 ### Agenda
 #### 1. Review role of each team member
