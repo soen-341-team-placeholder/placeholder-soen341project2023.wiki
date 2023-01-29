@@ -1,0 +1,36 @@
+# Sprint #1 Meeting Minutes
+
+## Meeting #1
+
+### **Details**
+> ##### Date: January 29, 2023
+> ##### Start Time: 11 am
+> ##### End Time: ---
+
+### Attendees
+
+- *Walid Achlaf*
+
+### Agenda
+#### 1. Review role of each team member
+
+* **Description:** 
+Make a final decision over the role of each team member, as a way to have a balanced team. Decide who will get to work on the frontend and who will for the backend.
+
+* **Conclusion:**
+
+#### 2. Go over the different tasks for end of the sprint
+
+* **Description:**
+Go over the different tasks to complete before the deadline to review what is left to be changed/completed.
+
+* **Conclusion:**
+
+#### 3. Task breakdown and assignment
+
+* **Description:**
+Discuss the different features of the project and start imagining user stories as well as their respective tasks for the next sprint (sprint #2). Assign a team member to each of the different tasks.
+
+* **Conclusion:**
+
+---
