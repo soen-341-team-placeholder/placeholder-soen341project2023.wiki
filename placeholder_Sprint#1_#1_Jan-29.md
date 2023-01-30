@@ -5,7 +5,7 @@
 ### **Details**
 > ##### Date: January 29, 2023
 > ##### Start Time: 4:35 pm
-> ##### End Time: ---
+> ##### End Time: 7:00 pm
 
 ### Attendees
 
@@ -29,6 +29,7 @@ Make a final decision over the role of each team member, as a way to have a bala
 Go over the different tasks to complete before the deadline to review what is left to be changed/completed.
 
 * **Conclusion:**
+
 
 #### 3. Task breakdown and assignment
 
