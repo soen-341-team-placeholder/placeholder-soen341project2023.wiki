@@ -22,30 +22,21 @@
 Make a final decision over the role of each team member, as a way to have a balanced team. Decide who will get to work on the frontend and who will for the backend.
 
 * **Conclusion:**
+We have decided, that we are going to have four people working on the frontend and two on the backend.
 
 #### 2. Go over the different tasks for end of the sprint
 
 * **Description:**
 Go over the different tasks to complete before the deadline to review what is left to be changed/completed.
 
-* **Conclusion:**
-
-
-#### 3. Task breakdown and assignment
-
-* **Description:**
-Discuss the different features of the project and start imagining user stories as well as their respective tasks for the next sprint (sprint #2). Assign a team member to each of the different tasks.
-
-* **Conclusion:**
-
 ---
 
 ## Meeting #2
 
 ### **Details**
-> ##### Date: Frebruary 2nd, 2023
-> ##### Start Time: 10:00 pm
-> ##### End Time:
+> ##### Date: February 2nd, 2023
+> ##### Start Time: 10:20 pm
+> ##### End Time: 12:22 am
 
 ### Attendees
 
@@ -54,10 +45,13 @@ Discuss the different features of the project and start imagining user stories a
 - *Youssef Alsheghri*
 - *Khalil Garaali*
 - *Minh Huynh*
+- *Wadeh Hamati*
 
 ### Agenda
-#### 1. 
+#### 1. Task breakdown and assignment
 
-* **Description:** 
+* **Description:**
+Discuss the different features of the project and start imagining user stories as well as their respective tasks for the next sprint (sprint #2). Assign a team member to each of the different tasks.
 
 * **Conclusion:**
+So we discussed about the core features of our projects, and wrote four user stories due for sprint two. Some of the user stories have not been added to GitHub issues yet.
