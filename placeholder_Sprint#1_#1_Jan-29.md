@@ -39,3 +39,25 @@ Discuss the different features of the project and start imagining user stories a
 * **Conclusion:**
 
 ---
+
+## Meeting #2
+
+### **Details**
+> ##### Date: Frebruary 2nd, 2023
+> ##### Start Time: 10:00 pm
+> ##### End Time:
+
+### Attendees
+
+- *Walid Achlaf*
+- *Bryan Andrianantenaina*
+- *Youssef Alsheghri*
+- *Khalil Garaali*
+- *Minh Huynh*
+
+### Agenda
+#### 1. 
+
+* **Description:** 
+
+* **Conclusion:**
