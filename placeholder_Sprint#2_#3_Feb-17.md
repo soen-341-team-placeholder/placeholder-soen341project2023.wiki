@@ -2,7 +2,7 @@
 
 ### **Details**
 
-> ##### Date: February 17nd, 2023
+> ##### Date: February 17, 2023
 > ##### Start Time: 6:00 pm
 > ##### End Time: 7:00 pm
 
